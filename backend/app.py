@@ -1,8 +1,8 @@
 # backend/app.py
 import os
 from flask import Flask, render_template, request, jsonify
-from backend.ai_engine import SmartFarmingAI
-import backend.database as db
+from ai_engine import SmartFarmingAI
+import database as db
 
 
 
