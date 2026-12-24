@@ -78,6 +78,3 @@ def get_logs():
         })
     return jsonify(log_list), 200
 
-if __name__ == '__main__':
-    # Flask application locally development server par run hogi port 5000 par
-    app.run(debug=True, host='0.0.0.0', port=5000)
